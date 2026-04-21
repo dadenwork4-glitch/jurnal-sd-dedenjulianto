@@ -1,3 +1,7 @@
 " Hari Ini saya belajar dasar kolaborasi perangkat lunak "
 
 "Saya akan berperan sebagai Product Lead dalam proyek kelompok"
+
+perbedaan antara staging area dan git directory adalah dalam penempatan file, staging area adalah jembatan antara wroking directory dan juga git directory, sedanhkan git directory adalah file/folder utama project
+
+"Saya sedang mengerjakan fitur di cabang terpisah."
